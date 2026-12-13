@@ -1,0 +1,61 @@
+11422248960	move_control	
+8423321600	move_name	MOVE/MOVE CURSOR
+13892694016	camera_name	CAMERA
+16371527680	camera_control	
+18892304384	jump_name	JUMP/SELECT
+21425664000	jump_control	Hold JUMP to jump higher.
+24038715392	roll_name	ROLL
+26819538944	roll_control	
+1180072783872	firstperson_name	FIRST PERSON MODE
+1181771476992	firstperson_control	
+1182950076416	centercam_name	FOCUS
+1184057372672	centercam_control	
+1415708782592	attack_name	TAIL SPIN
+1420599341056	attack_control	
+1422356754432	hover_name	AIR GLIDE
+1423929618432	hover_control	
+1447547744256	dive_name	HORN DIVE
+1448466296832	dive_control	
+1449640701952	projectile_name	BUBBLE SHOT
+1451003850752	projectile_control	
+2776429080576	interact_name	INTERACT
+2780082319360	interact_control	
+3318291214336	throw_name	WIND UP & THROW
+3320447086592	throw_control	
+23419806658179072	submerge_name	SUBMERGE
+78936741356969984	throw_control_controller	Hold B Button, turn to aim, then release to throw.
+78936679172218880	throw_control_keyboard	Hold Left Mouse Button, turn to aim, then release to throw.
+78936918293684224	throw_control_switch	Hold A Button, turn to aim, then release to throw.
+79259825259618304	interact_control_keyboard	E Button\nYou know you can interact when you see a ? bubble appear!
+79259847615258624	interact_control_controller	X Button\nYou know you can interact when you see a ? bubble appear!
+79259861875892224	interact_control_switch	Y Button\nYou know you can interact when you see a ? bubble appear!
+79266587735957504	attack_control_keyboard	Left Mouse Button
+79266587735957505	attack_control_controller	B Button
+79266587735957506	attack_control_switch	A Button
+79266587735957507	camera_control_keyboard	Mouse
+79266587735957508	camera_control_controller	Right Stick
+79266587735957509	camera_control_switch	Right Stick
+79266587735957510	centercam_control_keyboard	Middle Mouse Button
+79266587735957511	centercam_control_controller	Right Button
+79266587735957512	centercam_control_switch	Right Button
+79266587735957513	dive_control_keyboard	Hold Left Mouse Button while airborne
+79266587735957514	dive_control_controller	Hold B Buutton while airborne
+79266587735957515	dive_control_switch	Hold A Button while airborne
+79266587735957516	firstperson_control_keyboard	R Key
+79266587735957517	firstperson_control_controller	Press Right Stick
+79266587735957518	firstperson_control_switch	Press Right Stick
+79266587735957519	hover_control_keyboard	Press Space Bar while airborne. \nHold to slow descent, release to build speed.
+79266587735957520	hover_control_controller	Press A Button while airborne.\nHold to slow descent, release to build speed.
+79266587735957521	hover_control_switch	Press B Button while airborne.\nHold to slow descent, release to build speed.
+79266587735957522	jump_control_keyboard	Space Bar\n(Hold to jump higher.)
+79266587735957523	jump_control_controller	A Button\n(Hold to jump higher.)
+79266587735957524	jump_control_switch	B Button\n(Hold to jump higher.)
+79266587735957525	move_control_keyboard	WASD/Arrow Keys
+79266587735957526	move_control_controller	Left Stick
+79266587735957527	move_control_switch	Left Stick
+79266587735957528	projectile_control_keyboard	Q Key
+79266587735957529	projectile_control_controller	Y Button
+79266587735957530	projectile_control_switch	X Button
+79266587735957531	roll_control_keyboard	Hold Right Mouse Button\n(Sit while not moving, Roll while moving, Submerge while paddling)
+79266587735957532	roll_control_controller	Hold Right Trigger\n(Sit while not moving, Roll while moving, Submerge while paddling)
+79266587735957533	roll_control_switch	Hold Right Trigger\n(Sit while not moving, Roll while moving, Submerge while paddling)

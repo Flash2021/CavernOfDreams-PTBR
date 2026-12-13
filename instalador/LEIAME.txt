@@ -1,0 +1,35 @@
+﻿CAVERN OF DREAMS - TRADUÇÃO PT-BR v1.0
+=====================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/CavernOfDreams-PTBR
+
+Jogo original: Cavern of Dreams, de Bynine Studio (versão Steam).
+
+O QUE É TRADUZIDO
+- Todos os diálogos, placas, dicas, enciclopédia, nomes de personagens e mundos.
+- Menus (principal, pausa, opções, controles) e créditos.
+- Letras acentuadas adicionadas à fonte do menu principal.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "Cavern of Dreams.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo normalmente pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada antes
+de mexer em qualquer coisa, e guarda uma cópia dos originais em
+"PTBR_Traducao\originais", dentro da pasta do jogo.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Cavern of Dreams - Tradução PT-BR".
+Os arquivos originais do jogo são restaurados.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que os arquivos
+não são da versão esperada, o jogo recebeu uma atualização e a
+tradução precisa ser ajustada para a nova versão.
